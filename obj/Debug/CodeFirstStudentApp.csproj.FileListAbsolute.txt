@@ -1,0 +1,12 @@
+E:\CodeFirstStudentApp\CodeFirstStudentApp\bin\Debug\CodeFirstStudentApp.exe.config
+E:\CodeFirstStudentApp\CodeFirstStudentApp\bin\Debug\CodeFirstStudentApp.exe
+E:\CodeFirstStudentApp\CodeFirstStudentApp\bin\Debug\CodeFirstStudentApp.pdb
+E:\CodeFirstStudentApp\CodeFirstStudentApp\bin\Debug\EntityFramework.dll
+E:\CodeFirstStudentApp\CodeFirstStudentApp\bin\Debug\EntityFramework.SqlServer.dll
+E:\CodeFirstStudentApp\CodeFirstStudentApp\bin\Debug\EntityFramework.xml
+E:\CodeFirstStudentApp\CodeFirstStudentApp\bin\Debug\EntityFramework.SqlServer.xml
+E:\CodeFirstStudentApp\CodeFirstStudentApp\obj\Debug\CodeFirstStudentApp.csproj.AssemblyReference.cache
+E:\CodeFirstStudentApp\CodeFirstStudentApp\obj\Debug\CodeFirstStudentApp.csproj.CoreCompileInputs.cache
+E:\CodeFirstStudentApp\CodeFirstStudentApp\obj\Debug\CodeFirs.182B5343.Up2Date
+E:\CodeFirstStudentApp\CodeFirstStudentApp\obj\Debug\CodeFirstStudentApp.exe
+E:\CodeFirstStudentApp\CodeFirstStudentApp\obj\Debug\CodeFirstStudentApp.pdb
